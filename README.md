@@ -10,6 +10,19 @@ o slide sem instalar nada. Não envie dados confidenciais para a demonstração.
 
 *Slide gerado a partir de `modelo_status_report.xlsx` (Projeto Aurora, dados fictícios).*
 
+## TL;DR
+
+- **O que é:** gera um status report one-page em PowerPoint a partir de uma planilha Excel no formato do modelo.
+- **Sem instalar nada:** use a demonstração em [report.jpfranca.com](https://report.jpfranca.com). Não envie dados confidenciais.
+- **Windows:** instale o [Python 3.13](https://www.python.org/downloads/) (marque *Add python.exe to PATH*), baixe o repositório e dê duplo clique em **`iniciar.bat`**. O app abre em `http://localhost:8501`.
+- **Linux (sobe como serviço):**
+  ```bash
+  git clone https://github.com/jpfranca-br/status_report_generator.git
+  cd status_report_generator && ./install.sh
+  ```
+- **Uso:** **Baixar modelo** → preencha → suba a planilha → **Baixar PowerPoint**.
+- **Linha de comando:** `python gerador.py projeto.xlsx` gera `projeto.pptx`.
+
 ## O que o slide traz
 
 - Cabeçalho com nome, descrição, período do projeto e farol (geral + escopo, tempo, custo, recursos, qualidade)
